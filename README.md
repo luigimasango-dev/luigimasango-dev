@@ -1,3 +1,5 @@
+<img src="brand/ubuntu-labs-banner.png" alt="Ubuntu Labs. Check first. Then decide." width="100%">
+
 ## Luigi Masango
 
 I build and run AI agent systems that do real work, in Python, JavaScript and PowerShell on
@@ -8,9 +10,10 @@ Electric Wire in Alrode, running fine wire drawing, stranding and extrusion mach
 computer science degree. Everything below I built by directing coding agents and then checking
 what they produced on disk, which is where the habits further down come from.
 
-### Ubuntu Lab Consultants
+### Ubuntu Labs
 
-I run Ubuntu Lab Consultants (Pty) Ltd, a consultancy for private businesses. The software
+I trade as Ubuntu Labs, a sole proprietorship: a Gauteng consultancy for apps, security testing,
+compliance and public records, fraud response and tenders, at [ubuntulabs.co.za](https://ubuntulabs.co.za). The software
 exists so one person can do the research, coordination and follow-up of a small office. The
 consulting work so far: sourcing tenders and matching them to businesses that can deliver,
 lining up partners where a bid needs a skill or grading we lack, screening businesses against
@@ -91,12 +94,12 @@ Every failure that costs real time or money gets a numbered lesson. There are 35
 
 ### Currently
 
-Running Ubuntu Lab Consultants and building the tools behind it. Open to contract work on
+Running Ubuntu Labs and building the tools behind it. Open to contract work on
 operations coordination, Python, agent orchestration, MCP servers and test-first delivery.
 
 ### Contact
 
-luigimasango@gmail.com · [LinkedIn](https://www.linkedin.com/in/luigi-masango-417196111/) ·
-[Ubuntu Lab Consultants](https://luigimasango-dev.github.io/ulc-site/)
+luigi@ubuntulabs.co.za · [LinkedIn](https://www.linkedin.com/in/luigi-masango-417196111/) ·
+[ubuntulabs.co.za](https://ubuntulabs.co.za)
 
-Ubuntu Lab Consultants (Pty) Ltd: Exempted Micro Enterprise, 100% black-owned. Katlehong, Gauteng.
+Ubuntu Labs, a trading name of Luigi Masango, sole proprietor. Katlehong, Gauteng.
